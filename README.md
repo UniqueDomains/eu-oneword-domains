@@ -4,9 +4,9 @@
 
 1,000 real .eu one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [37,882 names on .eu](https://unique.domains/tld/eu); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [38,009 names on .eu](https://unique.domains/tld/eu); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-29,790 one-word .eu names are free to register today. Cheapest first year $4.20 at Dynadot, renewal $6.04 there. 119 .eu sales in the last 12 months, median $3,375.
+29,919 one-word .eu names are free to register today. Cheapest first year $4.20 at Dynadot, renewal $6.03 there. 119 .eu sales in the last 12 months, median $3,375.
 
 Live page: [unique.domains/tld/eu](https://unique.domains/tld/eu?utm_source=github&utm_medium=referral&utm_campaign=repo_eu_oneword_domains&utm_content=top_tld_page)
 
@@ -32,9 +32,11 @@ The first 20 rows of the file, in the file's order.
 
 | domain           | status    | purchase_price | renewal_price | attractiveness | demand | length |
 | ---------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
+| firm.eu          | resell    | —              | —             | high           | medium | 4      |
 | supergallant.eu  | available | $5.49          | $9.99         | high           | low    | 12     |
 | moderately.eu    | available | $5.68          | $5.68         | high           | low    | 10     |
 | recompost.eu     | available | $5.68          | $5.68         | high           | low    | 9      |
+| payor.eu         | resell    | —              | —             | high           | low    | 5      |
 | creations.eu     | resell    | —              | —             | high           | low    | 9      |
 | hardtack.eu      | available | $5.49          | $9.99         | high           | low    | 9      |
 | accorded.eu      | available | $5.68          | $5.68         | medium         | low    | 8      |
@@ -49,9 +51,7 @@ The first 20 rows of the file, in the file's order.
 | snuba.eu         | available | $5.68          | $5.68         | high           | low    | 5      |
 | encryption.eu    | resell    | —              | —             | high           | low    | 10     |
 | concluding.eu    | available | $5.49          | $9.99         | high           | low    | 10     |
-| timelessness.eu  | available | $5.49          | $9.99         | high           | low    | 12     |
-| sanctified.eu    | available | $5.49          | $9.99         | high           | low    | 10     |
-| hydrator.eu      | available | $5.88          | $5.88         | high           | low    | 8      |
+| xylophonist.eu   | available | $5.68          | $5.68         | high           | low    | 11     |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 10,161 names in the live list today.
+- The files hold 1,000 rows of the 10,922 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
