@@ -4,9 +4,9 @@
 
 1,000 real .eu one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [39,022 names on .eu](https://unique.domains/tld/eu); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [41,290 names on .eu](https://unique.domains/tld/eu); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-30,648 one-word .eu names are free to register today. Cheapest first year $4.70 at Dynadot, renewal $6.01 there. 119 .eu sales in the last 12 months, median $3,375.
+32,564 one-word .eu names are free to register today. Cheapest first year $4.70 at Dynadot, renewal $6.01 there. 119 .eu sales in the last 12 months, median $3,375.
 
 Live page: [unique.domains/tld/eu](https://unique.domains/tld/eu?utm_source=github&utm_medium=referral&utm_campaign=repo_eu_oneword_domains&utm_content=top_tld_page)
 
@@ -33,25 +33,25 @@ The first 20 rows of the file, in the file's order.
 | domain           | status    | purchase_price | renewal_price | attractiveness | demand | length |
 | ---------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
 | firm.eu          | resell    | —              | —             | high           | medium | 4      |
+| cranny.eu        | available | $5.68          | $5.68         | high           | low    | 6      |
 | supergallant.eu  | available | $5.49          | $9.99         | high           | low    | 12     |
 | moderately.eu    | available | $5.68          | $5.68         | high           | low    | 10     |
 | recompost.eu     | available | $5.68          | $5.68         | high           | low    | 9      |
+| scrunkly.eu      | available | $5.49          | $9.99         | high           | low    | 8      |
 | payor.eu         | resell    | —              | —             | high           | low    | 5      |
 | skilfull.eu      | available | $5.49          | $9.99         | high           | low    | 8      |
 | creations.eu     | resell    | —              | —             | high           | low    | 9      |
 | hardtack.eu      | available | $5.49          | $9.99         | high           | low    | 9      |
+| protomartyr.eu   | available | $4.98          | $10.98        | high           | low    | 11     |
 | accorded.eu      | available | $5.68          | $5.68         | medium         | low    | 8      |
 | peachiness.eu    | available | $5.68          | $5.68         | high           | low    | 10     |
+| superstrate.eu   | available | $5.88          | $5.88         | high           | low    | 11     |
 | splendaceous.eu  | available | $4.20          | $6.03         | high           | low    | 12     |
 | dysfunctional.eu | available | $6.98          | $10.98        | medium         | low    | 13     |
 | beignet.eu       | available | $5.68          | $5.68         | high           | low    | 7      |
 | involves.eu      | available | $5.49          | $9.99         | high           | low    | 8      |
+| antiperiodic.eu  | available | $4.98          | $10.98        | high           | low    | 12     |
 | apportioning.eu  | available | $5.68          | $5.68         | high           | low    | 12     |
-| dismantler.eu    | available | $5.68          | $5.68         | high           | low    | 10     |
-| jocosity.eu      | available | $5.68          | $5.68         | high           | low    | 8      |
-| speakingly.eu    | available | $5.68          | $5.68         | medium         | low    | 10     |
-| expendable.eu    | available | $4.84          | $6.19         | high           | low    | 10     |
-| bactericide.eu   | available | $5.49          | $9.99         | high           | low    | 11     |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 12,809 names in the live list today.
+- The files hold 1,000 rows of the 15,323 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
