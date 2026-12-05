@@ -1,18 +1,26 @@
-# Available .EU One-Word Domains
+# 38,812 Available One-Word .eu Domains
 
-**Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_eu_oneword_domains&utm_content=top_home).
+38,812 one-word .eu names are free to register today. Cheapest first year $4.68 at Dynadot, renewal $5.98 there. 119 .eu sales in the last 12 months, median $3,375.
 
-1,000 real .eu one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
+This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/eu?utm_source=github&utm_medium=referral&utm_campaign=repo_eu_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-Each word exists once on each ending. Unique.domains tracks [47,128 names on .eu](https://unique.domains/tld/eu); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+**[See all 38,812 names at unique.domains/tld/eu](https://unique.domains/tld/eu?utm_source=github&utm_medium=referral&utm_campaign=repo_eu_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/eu-oneword-domains/raw/main/eu.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/eu-oneword-domains/raw/main/eu.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/eu-oneword-domains/stargazers)
 
-37,604 one-word .eu names are free to register today. Cheapest first year $4.67 at Dynadot, renewal $5.97 there. 119 .eu sales in the last 12 months, median $3,375.
+**How many one-word .eu domains are still available?**
 
-Live page: [unique.domains/tld/eu](https://unique.domains/tld/eu?utm_source=github&utm_medium=referral&utm_campaign=repo_eu_oneword_domains&utm_content=top_tld_page)
+38,812 of the 48,408 .eu names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
-<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
+**How much does a .eu domain cost?**
+
+Dynadot is the cheapest first year today at $4.68, and renews at $5.98.
+
+**What do .eu domains sell for?**
+
+119 .eu sales in the last 12 months, median $3,375.
 
 ## Download
+
+<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
 
 - [eu.csv](https://github.com/UniqueDomains/eu-oneword-domains/raw/main/eu.csv), 1,000 rows
 - [eu.json](https://github.com/UniqueDomains/eu-oneword-domains/raw/main/eu.json), 1,000 rows
@@ -24,34 +32,34 @@ df = pd.read_csv("https://raw.githubusercontent.com/UniqueDomains/eu-oneword-dom
 print(df.head())
 ```
 
-Also on Kaggle, with every ending: [One-Word Domains by Ending](https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending).
+Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white"></a> <a href="https://huggingface.co/datasets/UniqueDomains/oneword-domains-by-ending"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black"></a>
 
 ## Sample rows
 
-The first 20 rows of the file, in the file's order.
+The first 20 names of the file in alphabetical order.
 
-| domain           | status    | purchase_price | renewal_price | attractiveness | demand | length |
-| ---------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| keelboat.eu      | available | $5.68          | $5.68         | high           | low    | 8      |
-| firm.eu          | resell    | —              | —             | high           | medium | 4      |
-| cranny.eu        | available | $5.68          | $5.68         | high           | low    | 6      |
-| supergallant.eu  | available | $5.49          | $9.99         | high           | low    | 12     |
-| moderately.eu    | available | $5.68          | $5.68         | high           | low    | 10     |
-| recompost.eu     | available | $5.68          | $5.68         | high           | low    | 9      |
-| scrunkly.eu      | available | $5.49          | $9.99         | high           | low    | 8      |
-| payor.eu         | resell    | —              | —             | high           | low    | 5      |
-| superkingdom.eu  | available | $5.68          | $5.68         | high           | low    | 12     |
-| skilfull.eu      | available | $5.49          | $9.99         | high           | low    | 8      |
-| creations.eu     | resell    | —              | —             | high           | low    | 9      |
-| hardtack.eu      | available | $5.49          | $9.99         | high           | low    | 9      |
-| protomartyr.eu   | available | $4.98          | $10.98        | high           | low    | 11     |
-| microcavity.eu   | available | $4.68          | $5.99         | high           | low    | 11     |
-| accorded.eu      | available | $5.68          | $5.68         | medium         | low    | 8      |
-| peachiness.eu    | available | $5.68          | $5.68         | high           | low    | 10     |
-| superstrate.eu   | available | $5.88          | $5.88         | high           | low    | 11     |
-| splendaceous.eu  | available | $4.20          | $6.03         | high           | low    | 12     |
-| dysfunctional.eu | available | $6.98          | $10.98        | medium         | low    | 13     |
-| beignet.eu       | available | $5.68          | $5.68         | high           | low    | 7      |
+| domain          | status    | purchase_price | renewal_price | demand | length |
+| --------------- | --------- | -------------- | ------------- | ------ | ------ |
+| abatic.eu       | available | $5.88          | $5.88         | low    | 6      |
+| accorded.eu     | available | $5.68          | $5.68         | low    | 8      |
+| acquitted.eu    | available | $5.88          | $5.88         | low    | 9      |
+| acushla.eu      | available | $5.98          | $10.98        | low    | 7      |
+| additionist.eu  | available | $5.68          | $5.68         | low    | 11     |
+| addorse.eu      | available | $5.49          | $9.99         | low    | 7      |
+| admonition.eu   | available | $6.98          | $10.98        | low    | 10     |
+| adopt.eu        | resell    | —              | —             | low    | 5      |
+| adprep.eu       | available | $5.68          | $5.68         | low    | 6      |
+| advertiser.eu   | resell    | —              | —             | low    | 10     |
+| aeroallergy.eu  | available | $5.49          | $9.99         | low    | 11     |
+| affinitive.eu   | available | $5.49          | $9.99         | low    | 10     |
+| affirms.eu      | available | $5.49          | $9.99         | low    | 7      |
+| alboka.eu       | available | $5.68          | $5.68         | low    | 6      |
+| alexandrite.eu  | available | $5.68          | $5.68         | low    | 11     |
+| allaud.eu       | available | $4.20          | $6.03         | low    | 6      |
+| almightyship.eu | available | $5.68          | $5.68         | low    | 12     |
+| almondine.eu    | available | $5.49          | $9.99         | low    | 9      |
+| ameliorize.eu   | available | $5.68          | $5.68         | low    | 10     |
+| amended.eu      | resell    | $4.99          | $11.99        | low    | 7      |
 
 ## What is in the data
 
@@ -70,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 19,061 names in the live list today.
+- The files hold 1,000 rows of the 21,652 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
