@@ -1,14 +1,14 @@
-# 38,812 Available One-Word .eu Domains
+# 41,356 Available One-Word .eu Domains
 
-38,812 one-word .eu names are free to register today. Cheapest first year $4.68 at Dynadot, renewal $5.98 there. 119 .eu sales in the last 12 months, median $3,375.
+41,356 one-word .eu names are free to register today. Cheapest first year $4.68 at Dynadot, renewal $5.98 there. 122 .eu sales in the last 12 months, median $3,407.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/eu?utm_source=github&utm_medium=referral&utm_campaign=repo_eu_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 38,812 names at unique.domains/tld/eu](https://unique.domains/tld/eu?utm_source=github&utm_medium=referral&utm_campaign=repo_eu_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/eu-oneword-domains/raw/main/eu.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/eu-oneword-domains/raw/main/eu.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/eu-oneword-domains/stargazers)
+**[See all 41,356 names at unique.domains/tld/eu](https://unique.domains/tld/eu?utm_source=github&utm_medium=referral&utm_campaign=repo_eu_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/eu-oneword-domains/raw/main/eu.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/eu-oneword-domains/raw/main/eu.json) • [.com list (5,194 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (44,891 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/eu-oneword-domains/stargazers)
 
 **How many one-word .eu domains are still available?**
 
-38,812 of the 48,408 .eu names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+41,356 of the 51,088 .eu names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .eu domain cost?**
 
@@ -16,7 +16,7 @@ Dynadot is the cheapest first year today at $4.68, and renews at $5.98.
 
 **What do .eu domains sell for?**
 
-119 .eu sales in the last 12 months, median $3,375.
+122 .eu sales in the last 12 months, median $3,407.
 
 ## Download
 
@@ -42,6 +42,7 @@ The first 20 names of the file in alphabetical order.
 | --------------- | --------- | -------------- | ------------- | ------ | ------ |
 | abatic.eu       | available | $5.88          | $5.88         | low    | 6      |
 | accorded.eu     | available | $5.68          | $5.68         | low    | 8      |
+| acicula.eu      | available | $5.68          | $5.68         | low    | 7      |
 | acquitted.eu    | available | $5.88          | $5.88         | low    | 9      |
 | acushla.eu      | available | $5.98          | $10.98        | low    | 7      |
 | additionist.eu  | available | $5.68          | $5.68         | low    | 11     |
@@ -53,13 +54,12 @@ The first 20 names of the file in alphabetical order.
 | aeroallergy.eu  | available | $5.49          | $9.99         | low    | 11     |
 | affinitive.eu   | available | $5.49          | $9.99         | low    | 10     |
 | affirms.eu      | available | $5.49          | $9.99         | low    | 7      |
+| alapa.eu        | available | $5.68          | $5.68         | low    | 5      |
 | alboka.eu       | available | $5.68          | $5.68         | low    | 6      |
 | alexandrite.eu  | available | $5.68          | $5.68         | low    | 11     |
-| allaud.eu       | available | $4.20          | $6.03         | low    | 6      |
 | almightyship.eu | available | $5.68          | $5.68         | low    | 12     |
 | almondine.eu    | available | $5.49          | $9.99         | low    | 9      |
 | ameliorize.eu   | available | $5.68          | $5.68         | low    | 10     |
-| amended.eu      | resell    | $4.99          | $11.99        | low    | 7      |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 21,652 names in the live list today.
+- The files hold 1,000 rows of the 25,004 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
@@ -118,6 +118,7 @@ One-word domains by ending:
 - [.now](https://github.com/UniqueDomains/now-oneword-domains), [page](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_eu_oneword_domains&utm_content=related_tld_page)
 - [.org](https://github.com/UniqueDomains/org-oneword-domains), [page](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_eu_oneword_domains&utm_content=related_tld_page)
 - [.sh](https://github.com/UniqueDomains/sh-oneword-domains), [page](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_eu_oneword_domains&utm_content=related_tld_page)
+- [.si](https://github.com/UniqueDomains/si-oneword-domains), [page](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_eu_oneword_domains&utm_content=related_tld_page)
 - [.to](https://github.com/UniqueDomains/to-oneword-domains), [page](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_eu_oneword_domains&utm_content=related_tld_page)
 - [.tv](https://github.com/UniqueDomains/tv-oneword-domains), [page](https://unique.domains/tld/tv?utm_source=github&utm_medium=referral&utm_campaign=repo_eu_oneword_domains&utm_content=related_tld_page)
 - [.uk](https://github.com/UniqueDomains/uk-oneword-domains), [page](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_eu_oneword_domains&utm_content=related_tld_page)
