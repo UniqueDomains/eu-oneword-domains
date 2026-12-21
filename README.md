@@ -1,14 +1,14 @@
-# 80,807 Available One-Word .eu Domains
+# 83,284 Available One-Word .eu Domains
 
-80,807 one-word .eu names are free to register today. Cheapest first year $4.61 at Dynadot, renewal $5.89 there. 131 .eu sales in the last 12 months, median $3,462.
+83,284 one-word .eu names are free to register today. Cheapest first year $4.61 at Dynadot, renewal $5.89 there. 131 .eu sales in the last 12 months, median $3,462.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/eu?utm_source=github&utm_medium=referral&utm_campaign=repo_eu_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 80,807 names at unique.domains/tld/eu](https://unique.domains/tld/eu?utm_source=github&utm_medium=referral&utm_campaign=repo_eu_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/eu-oneword-domains/raw/main/eu.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/eu-oneword-domains/raw/main/eu.json) • [.com list (15,279 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (80,853 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (27,278)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/eu-oneword-domains/stargazers)
+**[See all 83,284 names at unique.domains/tld/eu](https://unique.domains/tld/eu?utm_source=github&utm_medium=referral&utm_campaign=repo_eu_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/eu-oneword-domains/raw/main/eu.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/eu-oneword-domains/raw/main/eu.json) • [.com list (15,817 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (82,493 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (28,304)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/eu-oneword-domains/stargazers)
 
 **How many one-word .eu domains are still available?**
 
-80,807 of the 92,009 .eu names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+83,284 of the 94,592 .eu names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .eu domain cost?**
 
@@ -45,12 +45,9 @@ The first 20 names of the file in alphabetical order.
 | abrogate.eu      | available | $5.68          | $5.68         | low    | 8      |
 | abudefduf.eu     | available | $5.68          | $5.68         | low    | 9      |
 | accorded.eu      | available | $5.68          | $5.68         | low    | 8      |
-| acquitted.eu     | available | $5.88          | $5.88         | low    | 9      |
-| addorse.eu       | available | $5.49          | $9.99         | low    | 7      |
 | adenovirus.eu    | available | $4.69          | $6            | low    | 10     |
 | adipokine.eu     | available | $5.68          | $5.68         | low    | 9      |
 | admissibility.eu | available | $5.68          | $5.68         | low    | 13     |
-| admonition.eu    | available | $5.49          | $9.99         | low    | 10     |
 | adopt.eu         | resell    | —              | —             | low    | 5      |
 | adprep.eu        | available | $5.68          | $5.68         | low    | 6      |
 | adultwear.eu     | available | $5.68          | $5.68         | low    | 9      |
@@ -60,6 +57,9 @@ The first 20 names of the file in alphabetical order.
 | afterdeck.eu     | available | $5.68          | $5.68         | low    | 9      |
 | aftersight.eu    | available | $5.49          | $9.99         | low    | 10     |
 | agrimony.eu      | available | $5.68          | $5.68         | low    | 8      |
+| airlanding.eu    | available | $5.49          | $9.99         | low    | 10     |
+| akialoa.eu       | available | $5.68          | $5.68         | low    | 7      |
+| alapa.eu         | available | $5.68          | $5.68         | low    | 5      |
 
 ## What is in the data
 
