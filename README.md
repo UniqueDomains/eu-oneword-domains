@@ -1,18 +1,18 @@
-# 93,558 Available One-Word .eu Domains
+# 96,953 Available One-Word .eu Domains
 
-93,558 one-word .eu names are free to register today. Cheapest first year $4.62 at Dynadot, renewal $5.91 there. 131 .eu sales in the last 12 months, median $3,462.
+96,953 one-word .eu names are free to register today. Cheapest first year $4.61 at Dynadot, renewal $5.89 there. 131 .eu sales in the last 12 months, median $3,462.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/eu?utm_source=github&utm_medium=referral&utm_campaign=repo_eu_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 93,558 names at unique.domains/tld/eu](https://unique.domains/tld/eu?utm_source=github&utm_medium=referral&utm_campaign=repo_eu_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/eu-oneword-domains/raw/main/eu.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/eu-oneword-domains/raw/main/eu.json) • [.com list (19,913 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (92,404 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (29,779)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/eu-oneword-domains/stargazers)
+**[See all 96,953 names at unique.domains/tld/eu](https://unique.domains/tld/eu?utm_source=github&utm_medium=referral&utm_campaign=repo_eu_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/eu-oneword-domains/raw/main/eu.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/eu-oneword-domains/raw/main/eu.json) • [.com list (21,114 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (95,680 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (30,155)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/eu-oneword-domains/stargazers)
 
 **How many one-word .eu domains are still available?**
 
-93,558 of the 105,086 .eu names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+96,953 of the 108,585 .eu names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .eu domain cost?**
 
-Dynadot is the cheapest first year today at $4.62, and renews at $5.91.
+Dynadot is the cheapest first year today at $4.61, and renews at $5.89.
 
 **What do .eu domains sell for?**
 
@@ -45,7 +45,6 @@ The first 20 names of the file in alphabetical order.
 | accorded.eu    | available | $5.68          | $5.68         | low    | 8      |
 | accuser.eu     | available | $5.49          | $9.99         | low    | 7      |
 | adenovirus.eu  | available | $4.69          | $6            | low    | 10     |
-| adipokine.eu   | available | $5.68          | $5.68         | low    | 9      |
 | adopt.eu       | resell    | —              | —             | low    | 5      |
 | adultwear.eu   | available | $5.68          | $5.68         | low    | 9      |
 | aegiceras.eu   | available | $5.49          | $9.99         | low    | 9      |
@@ -60,6 +59,7 @@ The first 20 names of the file in alphabetical order.
 | alectis.eu     | available | $5.98          | $10.98        | low    | 7      |
 | aleshop.eu     | available | $5.49          | $9.99         | low    | 7      |
 | alongsides.eu  | available | $5.49          | $9.99         | low    | 10     |
+| amprenavir.eu  | available | $5.68          | $5.68         | low    | 10     |
 
 ## What is in the data
 
